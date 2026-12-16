@@ -196,7 +196,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 /* ===== 구글 시트 동기화 설정 =====
    SYNC_URL: Apps Script 웹 앱 주소 (https://script.google.com/macros/s/..../exec)
    SYNC_KEY: Apps Script 의 KEY 와 같은 값 (비워두면 사용 안 함)                     */
-const SYNC_URL='';
+const SYNC_URL='https://script.google.com/macros/s/AKfycbz4WJl82G1l-MoB7U3zhOMBAWEr3zuPmqL82WMjpah3p5UUM52rL9YjvwgJxbgm3ZuP/exec';
 const SYNC_KEY='';
 /* ================================= */
 let draws=new Map(),busy=false,conflicts=[],queue=[],syncing=false,lastSync=0,syncErr=false;
